@@ -16,11 +16,15 @@ body{
   align-items:center;
   padding:20px 10%;
   background:#111827;
+  position:sticky;
+  top:0;
+  z-index:1000;
 }
 
 .logo{
-  font-size:24px;
+  font-size:26px;
   font-weight:bold;
+  color:#38bdf8;
 }
 
 .nav-links{
@@ -67,6 +71,16 @@ body{
   background:#3b82f6;
   color:white;
   cursor:pointer;
+} 
+
+.hero-content button,
+.contact-form button{
+  transition:0.3s;
+}
+
+.hero-content button:hover,
+.contact-form button:hover{
+  background:#2563eb;
 }
 
 .hero-image{
@@ -100,6 +114,11 @@ body{
   padding:25px;
   width:280px;
   border-radius:12px;
+  transition:0.3s;
+}
+
+.service-card:hover{
+  transform:translateY(-8px);
 }
 
 .contact-form{
@@ -148,4 +167,54 @@ body{
     max-width:320px;
   }
 
+}
+
+.footer{
+  text-align:center;
+  padding:25px;
+  background:#111827;
+  margin-top:50px;
+}
+
+.page-section{
+  padding:80px 10%;
+  text-align:center;
+  min-height:70vh;
+}
+
+.about-intro{
+  max-width:900px;
+  margin:20px auto 50px;
+  line-height:1.8;
+  color:#cbd5e1;
+  font-size:18px;
+}
+
+.about-content{
+  display:flex;
+  gap:25px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.about-card{
+  background:#1e293b;
+  padding:30px;
+  width:320px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.about-card:hover{
+  transform:translateY(-8px);
+}
+
+.about-card h2{
+  margin-bottom:15px;
+  color:#38bdf8;
+}
+
+.about-card p{
+  color:#cbd5e1;
+  line-height:1.7;
 }
