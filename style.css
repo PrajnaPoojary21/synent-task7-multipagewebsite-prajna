@@ -37,3 +37,43 @@ body{
 .nav-links a:hover{
   color:#38bdf8;
 }
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px 10%;
+  gap:50px;
+}
+
+.hero-content{
+  flex:1;
+}
+
+.hero-content h1{
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  color:#cbd5e1;
+  margin-bottom:25px;
+  line-height:1.6;
+}
+
+.hero-content button{
+  padding:14px 30px;
+  border:none;
+  border-radius:8px;
+  background:#3b82f6;
+  color:white;
+  cursor:pointer;
+}
+
+.hero-image{
+  flex:1;
+}
+
+.hero-image img{
+  width:100%;
+  border-radius:15px;
+}
